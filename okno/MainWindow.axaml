@@ -12,6 +12,7 @@
                    Foreground="#4A5C94"
                    HorizontalAlignment="Center"/>
         <Button Content="Kliknij"
-                HorizontalAlignment="Center"/>
+                HorizontalAlignment="Center"
+                Background="#FFF3C4"/>
     </StackPanel>
 </Window>
