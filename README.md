@@ -20,5 +20,5 @@
 
 11\. Dodaj pole wyboru "Lubię Avalonię". Diff: 6 linijki, rozumiem 6 z 6.
 
-
+12\. Dodaj drugi, mniejszy napis nad głównym. Diff: 5 linijki, rozumiem 5 z 5.
 

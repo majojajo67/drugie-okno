@@ -7,6 +7,10 @@
         Title="Warsztat"
         Background="#DCEBFA">
     <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center">
+        <TextBlock Text="Moje pierwsze okno z agentem"
+                   FontSize="16"
+                   Foreground="#4A5C94"
+                   HorizontalAlignment="Center"/>
         <TextBlock x:Name="Napis"
                    Text="Warsztat"
                    FontSize="40"
