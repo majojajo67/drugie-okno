@@ -18,5 +18,9 @@
                 Click="Kliknij_Click"/>
         <TextBox Watermark="Wpisz coś"
                  HorizontalAlignment="Center"/>
+        <Slider Minimum="0"
+                Maximum="100"
+                Width="250"
+                HorizontalAlignment="Center"/>
     </StackPanel>
 </Window>

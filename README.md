@@ -16,3 +16,5 @@
 
 9\. Dodaj pole tekstowe pod przyciskiem. Diff: X linijki, rozumiem 3 z 3.
 
+10\. Dodaj suwak pod polem tekstowym. Diff: X linijki, rozumiem 4 z 5.
+
