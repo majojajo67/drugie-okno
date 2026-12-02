@@ -2,3 +2,5 @@
 
 2\. Zmień tytuł okna na "Warsztat". Diff: 2 linijki, rozumiem 2 z 2.
 
+3\. Ustaw tło okna na pastelowy błękit. Diff: X linijki, rozumiem Y z X.
+
