@@ -6,9 +6,12 @@
         x:Class="okno.MainWindow"
         Title="Warsztat"
         Background="#DCEBFA">
-    <TextBlock Text="Warsztat"
-               FontSize="40"
-               Foreground="#4A5C94"
-               HorizontalAlignment="Center"
-               VerticalAlignment="Center"/>
+    <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center">
+        <TextBlock Text="Warsztat"
+                   FontSize="40"
+                   Foreground="#4A5C94"
+                   HorizontalAlignment="Center"/>
+        <Button Content="Kliknij"
+                HorizontalAlignment="Center"/>
+    </StackPanel>
 </Window>
