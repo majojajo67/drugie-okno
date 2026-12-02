@@ -4,3 +4,5 @@
 
 3\. Ustaw tło okna na pastelowy błękit. Diff: X linijki, rozumiem Y z X.
 
+4\. Zmień kolor napisu na granatowy. Diff: X linijki, rozumiem Y z X.
+
