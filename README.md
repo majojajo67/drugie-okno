@@ -24,3 +24,7 @@
 
 13\. Ustaw rozmiar okna na 600 na 450. Diff: 4 linijki, rozumiem 4 z 4.
 
+14\. Dodaj prostokąt z zaokrąglonymi rogami. Diff: 7 linijki, rozumiem 7 z 7.
+
+15\. Ustaw ciemny motyw aplikacji. Diff: 5 linijki, rozumiem 5 z 5.
+
