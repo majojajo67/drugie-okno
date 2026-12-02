@@ -22,5 +22,7 @@
                 Maximum="100"
                 Width="250"
                 HorizontalAlignment="Center"/>
+        <CheckBox Content="Lubię Avalonię"
+                  HorizontalAlignment="Center"/>
     </StackPanel>
 </Window>
