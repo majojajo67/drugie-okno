@@ -7,12 +7,16 @@
         Title="Warsztat"
         Background="#DCEBFA">
     <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center">
-        <TextBlock Text="Warsztat"
+        <TextBlock x:Name="Napis"
+                   Text="Warsztat"
                    FontSize="40"
                    Foreground="#4A5C94"
                    HorizontalAlignment="Center"/>
         <Button Content="Kliknij"
                 HorizontalAlignment="Center"
-                Background="#FFF3C4"/>
+                Background="#FFF3C4"
+                Click="Kliknij_Click"/>
+        <TextBox Watermark="Wpisz coś"
+                 HorizontalAlignment="Center"/>
     </StackPanel>
 </Window>

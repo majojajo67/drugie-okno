@@ -8,3 +8,11 @@
 
 5\. Powiększ czcionkę napisu do 40. Diff: X linijki, rozumiem 2 z 2.
 
+6\. Dodaj przycisk "Kliknij" pod napisem. Diff: X linijki, rozumiem 5 z 5.
+
+7\. Ustaw żółte tło przycisku. Diff: X linijki, rozumiem 3 z 3.
+
+8\. Kliknięcie przycisku zmienia napis na "Kliknięto". Diff: X linijek, rozumiem 4 z 4.
+
+9\. Dodaj pole tekstowe pod przyciskiem. Diff: X linijki, rozumiem 3 z 3.
+
