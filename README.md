@@ -22,3 +22,5 @@
 
 12\. Dodaj drugi, mniejszy napis nad głównym. Diff: 5 linijki, rozumiem 5 z 5.
 
+13\. Ustaw rozmiar okna na 600 na 450. Diff: 4 linijki, rozumiem 4 z 4.
+
