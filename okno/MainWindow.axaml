@@ -7,6 +7,7 @@
         Title="Warsztat"
         Background="#DCEBFA">
     <TextBlock Text="Warsztat"
+               Foreground="#4A5C94"
                HorizontalAlignment="Center"
                VerticalAlignment="Center"/>
 </Window>
