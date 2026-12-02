@@ -30,5 +30,10 @@
                 HorizontalAlignment="Center"/>
         <CheckBox Content="Lubię Avalonię"
                   HorizontalAlignment="Center"/>
+        <Border Width="200"
+                Height="40"
+                CornerRadius="8"
+                Background="#4A5C94"
+                HorizontalAlignment="Center"/>
     </StackPanel>
 </Window>
